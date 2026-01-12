@@ -1,0 +1,8 @@
+pandas
+matplotlib
+seaborn
+scikit-learn
+catboost
+numpy
+lightgbm
+xgboost
